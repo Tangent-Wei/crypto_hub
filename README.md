@@ -1,7 +1,3 @@
-Here is the English translation of the README file:
-
----
-
 # Preface
 
 - **Welcome to the most comprehensive blockchain and cryptocurrency resource collection on the internet—a dedicated information hub for crypto enthusiasts and beginners. Our goal is to make it easy for newcomers to get started while providing a one-stop information platform that brings together various commonly used tools and related resources to help you navigate the complex world of cryptocurrency with ease. Whether you are looking for centralized exchange (CEX) registration links (such as OKX, Gate.io, Binance, etc.), the latest data analysis tools, whale tracking, NFT market trends, or want to delve into DeFi, DAO, cross-chain technology, and secure crypto wallets, we have all the resources you need.  
@@ -16,40 +12,52 @@ We also warmly welcome community members to contribute suggestions and improveme
 
 Cryptocurrency exchanges serve as the gateway to trading digital assets, offering various trading pairs, security measures, and liquidity levels. Choosing a reputable exchange is crucial for secure and efficient trading. Below are some of the world's top centralized exchanges, known for their reliability, global accessibility, and advanced trading features.
 
-1. **[OKX](https://www.okx.com/join/github123)  
+1. **[OKX](https://www.okx.com/join/github123)**
    A leading global cryptocurrency exchange with high liquidity, a wide range of trading pairs, and advanced trading tools.  
    - Use referral code **github123** to get a **20% lifetime trading fee discount**.  
    - Claim a **crypto mystery box** after signing up, which contains free digital assets.  
    - Offers various deposit options, including peer-to-peer (P2P) trading, bank transfers, and third-party payment providers.  
 
 
-2. **[Binance](https://accounts.binance.com/register?ref=25203322)  
+2. **[Binance](https://accounts.binance.com/register?ref=25203322)**
    The **largest cryptocurrency exchange in the world by trading volume**, supporting a vast selection of cryptocurrencies and trading options.  
    - Use referral code **25203322** for a permanent trading fee discount.  
    - Advanced features include spot trading, futures, staking, and an NFT marketplace.  
    - Supports multiple fiat on-ramps and withdrawal methods worldwide.  
    - If you need help with registration or verification, check this **[Binance Registration & KYC Guide](https://dear-vision-808.notion.site/024d9025f9824f7789d036de2b81b723)**.  
 
-3. **[Gate.io](https://www.gate.io/signup/VlEWUFlX?ref_type=103)  
+3. **[Gate.io](https://www.gate.io/signup/VlEWUFlX?ref_type=103)**
    One of the most popular exchanges for **early access to new altcoins** before they appear on major platforms like Binance or OKX.  
    - Use referral code: **VlEWUFlX** for a permanent fee discount.
    - Register and claim a **crypto mystery box** with free tokens.  
    - Strong security features and a reputation for listing emerging blockchain projects.  
    - Supports spot trading, futures, margin trading, and copy trading.  
 
-   
+
 4. **[Bitget](https://www.bitget.com/zh-CN/referral/register?clacCode=TWJUFSKL&from=%2Fzh-CN%2Fevents%2Freferral-all-program&source=events&utmSource=PremierInviter)**  
-   A global crypto trading platform founded in 2018, headquartered in Singapore.  
-   Known for its contract trading (USDT-margined and coin-margined contracts) and **Copy Trading** feature.
+   A global cryptocurrency exchange founded in **2018**, headquartered in **Singapore**.  
+   - Specializes in **derivatives trading**, offering **USDT-margined and coin-margined contracts**.  
+   - Known for its **Copy Trading** feature, allowing users to follow top traders automatically.  
+   - Offers spot trading, futures, staking, and earning products.  
 
 5. **[HTX (formerly Huobi)](https://www.htx.com/invite/zh-cn/1f?invite_code=t5bw8223)**  
-   Once the largest exchange in China, now under the control of Justin Sun. Still highly relevant.
+   A well-established exchange with a strong presence in **Asia, Europe, and Latin America**.  
+   - Supports a **wide range of cryptocurrencies** and trading pairs.  
+   - Offers **spot, futures, margin trading, and staking services**.  
+   - Provides institutional-grade liquidity and advanced security features.  
 
 6. **[MEXC](https://www.mexc.com/)**  
-   Fastest for listing new altcoins but lost most Chinese users after leaving the mainland market.
+   A leading exchange known for its **fast listing of new altcoins and innovative projects**.  
+   - Popular among **early adopters and traders** looking for newly launched tokens.  
+   - Offers **spot trading, futures, staking, and launchpad services**.  
+   - Strong focus on global markets with multilingual support.  
 
 7. **[Bybit](https://www.bybit.com/)**  
-   Popular in Hong Kong and Taiwan.
+   A highly popular exchange **focused on derivatives trading** with a growing spot market.  
+   - Well-known for its **low-latency trading engine** and **deep liquidity**.  
+   - Offers **USDT and coin-margined perpetual contracts**, copy trading, and launchpad events.  
+   - Gaining popularity in **Europe, Asia, and Latin America**, with a focus on **pro traders**.  
+
 
 - These platforms offer different features and services, including supported tokens, user interfaces, trading fees, and security measures. Choose the one that best suits your needs.  
   **Note:** Investing in cryptocurrencies carries risks, including market volatility and platform security. Conduct thorough research before investing.
