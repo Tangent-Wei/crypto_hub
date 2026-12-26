@@ -168,7 +168,7 @@ Here's the continuation of the English translation of the README file:
    Offers the latest industry news, expert opinions, and insights into emerging blockchain trends.
 
 
-   8. **[Mooncatcher Wire](https://www.mooncatcherwire.com/)**  
+8. **[Mooncatcher Wire](https://www.mooncatcherwire.com/)**  
    A free live crypto news wire that ranks top stories by market impact.
 
 ---
